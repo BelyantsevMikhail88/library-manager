@@ -7,11 +7,5 @@
 - File storage
 - Console interface
 
-## Technologies
-- Java
-- OOP
-- File I/O
-- Git
-
 ## Author
 Михаил Белянцев
