@@ -1,0 +1,27 @@
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Build directories
+bin/
+build/
+target/
+out/
+dist/
+
+# Data files
+*.dat
+data/
